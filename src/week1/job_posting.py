@@ -135,8 +135,8 @@ for index, data in enumerate(job_postings, start=1):
 
         # Put a breakpoint on the fifth posting to debug it.
         # This condition ensures it runs only for the failing case.
-        if index == 5:
-            breakpoint()
+        # if index == 5:
+        #     breakpoint()
 
         job = JobPosting.model_validate(data)
 
