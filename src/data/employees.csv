@@ -1,0 +1,11 @@
+employee_id,name,department,age,salary,experience
+1,Rahul,IT,25,60000,2
+2,Priya,HR,28,45000,4
+3,Arjun,IT,30,85000,6
+4,Sneha,Finance,26,55000,3
+5,Kiran,IT,32,95000,8
+6,Ananya,HR,24,40000,1
+7,Vikram,Finance,29,70000,5
+8,Meera,IT,27,,4
+9,Ravi,Finance,31,80000,7
+10,Divya,HR,26,50000,3
