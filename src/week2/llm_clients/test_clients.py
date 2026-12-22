@@ -1,5 +1,5 @@
 from dotenv import load_dotenv
-
+from .base import LLMClient, StructuredLLMClient
 from .base import LLMClient
 from .groq_client import GroqClient
 from .gemini_client import GeminiClient
@@ -25,7 +25,7 @@ def ask_llm(client: LLMClient, prompt: str):
     )
 
 
-def test_provider(name, client):
+def run_provider(name, client):
 
     print("\n" + "=" * 50)
     print(f"Testing {name}")
@@ -42,20 +42,34 @@ def test_provider(name, client):
     except Exception as error:
         print(f"\n{name} test failed: {error}")
 
+def check_protocols():
+
+    providers = [
+        ("Groq", GroqClient()),
+        ("Gemini", GeminiClient()),
+        ("Ollama", OllamaClient()),
+    ]
+
+    for name, client in providers:
+
+        print(f"\nChecking {name}")
+
+        print(
+            "LLMClient:",
+            isinstance(client, LLMClient)
+        )
+
+        print(
+            "StructuredLLMClient:",
+            isinstance(client, StructuredLLMClient)
+        )
 
 if __name__ == "__main__":
 
-    providers = [
-        ("Groq", GroqClient),
-        ("Gemini", GeminiClient),
-        ("Ollama", OllamaClient),
-    ]
+    check_protocols()
+    extractor = StructuredExtractor(
+    client=OllamaClient(),
+    model=JobPosting)
 
-    for name, client_class in providers:
+job = extractor.extract(prompt)
 
-        try:
-            client = client_class()
-            test_provider(name, client)
-
-        except Exception as error:
-            print(f"\nCould not initialize {name}: {error}")
