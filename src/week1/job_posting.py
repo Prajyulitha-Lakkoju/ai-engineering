@@ -1,5 +1,5 @@
 
-from pydantic import BaseModel, Field, ValidationError, model_validator
+from pydantic import BaseModel, Field, ValidationError, model_validator, ConfigDict
 
 
 # ============================================================
@@ -32,13 +32,14 @@ print(f"Bonus: {bonus}")
 # ============================================================
 
 class JobPosting(BaseModel):
+    model_config = ConfigDict(extra="forbid")
 
     title: str = Field(min_length=1)
     company: str = Field(min_length=1)
     location: str = Field(min_length=1)
 
-    salary_min: int = Field(ge=0)
-    salary_max: int = Field(ge=0)
+    salary_min: int | None = Field(ge=0)
+    salary_max: int | None = Field(ge=0)
 
     skills: list[str]
     remote: bool
@@ -47,7 +48,11 @@ class JobPosting(BaseModel):
     @model_validator(mode="after")
     def validate_salary_range(self):
 
-        if self.salary_min > self.salary_max:
+        if (
+            self.salary_min is not None
+            and self.salary_max is not None
+            and self.salary_min > self.salary_max
+        ):
             raise ValueError(
                 "Minimum salary cannot exceed maximum salary"
             )
