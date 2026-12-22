@@ -1,0 +1,13 @@
+
+models:
+  example-model:
+    provider: example
+    input_price_per_million: 0.50
+    output_price_per_million: 2.00
+    effective_from: "2026-01-01"
+
+  example-model-v2:
+    provider: example
+    input_price_per_million: 1.00
+    output_price_per_million: 4.00
+    effective_from: "2026-07-01"
