@@ -1,0 +1,151 @@
+[
+    {
+        "id": 1,
+        "title": "AI Engineer",
+        "company": "Google",
+        "location": "Bangalore",
+        "salary_min": 1200000,
+        "salary_max": 2000000,
+        "skills": [
+            "Python",
+            "Machine Learning",
+            "SQL",
+            "TensorFlow"
+        ],
+        "remote": false
+    },
+    {
+        "id": 2,
+        "title": "Python Developer",
+        "company": "Microsoft",
+        "location": "Hyderabad",
+        "salary_min": 800000,
+        "salary_max": 1500000,
+        "skills": [
+            "Python",
+            "FastAPI",
+            "PostgreSQL"
+        ],
+        "remote": true
+    },
+    {
+        "id": 3,
+        "title": "Generative AI Engineer",
+        "company": "Amazon",
+        "location": "Bangalore",
+        "salary_min": 1500000,
+        "salary_max": 2500000,
+        "skills": [
+            "Python",
+            "LLMs",
+            "LangChain",
+            "PyTorch"
+        ],
+        "remote": true
+    },
+    {
+        "id": 4,
+        "title": "Frontend Developer",
+        "company": "Infosys",
+        "location": "Mysore",
+        "salary_min": 600000,
+        "salary_max": 1000000,
+        "skills": [
+            "JavaScript",
+            "React",
+            "HTML",
+            "CSS"
+        ],
+        "remote": false
+    },
+    {
+        "id": 5,
+        "title": "Machine Learning Engineer",
+        "company": "OpenAI",
+        "location": "Remote",
+        "salary_min": 2000000,
+        "salary_max": 3500000,
+        "skills": [
+            "Python",
+            "PyTorch",
+            "Deep Learning",
+            "Transformers"
+        ],
+        "remote": true
+    },
+    {
+        "id": 6,
+        "title": "Backend Engineer",
+        "company": "Flipkart",
+        "location": "Bangalore",
+        "salary_min": null,
+        "salary_max": null,
+        "skills": [
+            "Java",
+            "Spring Boot",
+            "MySQL",
+            "Redis"
+        ],
+        "remote": null
+    },
+    {
+        "id": 7,
+        "title": "Data Scientist",
+        "company": "Deloitte",
+        "location": "Hyderabad",
+        "salary_min": 1000000,
+        "salary_max": 1800000,
+        "skills": [
+            "Python",
+            "SQL",
+            "Pandas",
+            "NumPy",
+            "Statistics"
+        ],
+        "remote": false
+    },
+    {
+        "id": 8,
+        "title": "Embedded Software Engineer",
+        "company": "Tesla",
+        "location": "Pune",
+        "salary_min": 1200000,
+        "salary_max": 2200000,
+        "skills": [
+            "C++",
+            "Embedded C",
+            "RTOS"
+        ],
+        "remote": false
+    },
+    {
+        "id": 9,
+        "title": "Cloud Engineer",
+        "company": "Accenture",
+        "location": "Chennai",
+        "salary_min": null,
+        "salary_max": null,
+        "skills": [
+            "AWS",
+            "Docker",
+            "Kubernetes",
+            "Terraform"
+        ],
+        "remote": null
+    },
+    {
+        "id": 10,
+        "title": "Senior Software Engineer",
+        "company": "Netflix",
+        "location": "Mumbai",
+        "salary_min": 3000000,
+        "salary_max": 4500000,
+        "skills": [
+            "Java",
+            "Distributed Systems",
+            "Microservices",
+            "AWS"
+        ],
+        "remote": true
+    }
+]

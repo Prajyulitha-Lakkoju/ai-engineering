@@ -1,0 +1,42 @@
+[
+    {
+        "id": 1,
+        "job_text": "Hiring AI Engineer at Google in Bangalore. Annual salary ranges from 12 LPA to 20 LPA. Required skills include Python, Machine Learning, SQL and TensorFlow. This is an on-site position."
+    },
+    {
+        "id": 2,
+        "job_text": "Microsoft is looking for a Python Developer in Hyderabad. Compensation is 8-15 LPA annually. Candidates should know Python, FastAPI and PostgreSQL. Remote work is available."
+    },
+    {
+        "id": 3,
+        "job_text": "Amazon seeks a Generative AI Engineer in Bangalore. Salary: 15-25 LPA. Skills required: Python, LLMs, LangChain and PyTorch. Work from home is permitted."
+    },
+    {
+        "id": 4,
+        "job_text": "Infosys is hiring a Frontend Developer in Mysore. Annual compensation is 6-10 LPA. Required skills: JavaScript, React, HTML and CSS. Employees must work from the office."
+    },
+    {
+        "id": 5,
+        "job_text": "OpenAI is hiring a Machine Learning Engineer. Location: Remote. Salary ranges from 20 LPA to 35 LPA. Required skills include Python, PyTorch, Deep Learning and Transformers."
+    },
+    {
+        "id": 6,
+        "job_text": "Looking for a Backend Engineer at Flipkart, Bangalore. Skills: Java, Spring Boot, MySQL and Redis. Salary details will be discussed during the interview. Hybrid work arrangement."
+    },
+    {
+        "id": 7,
+        "job_text": "Data Scientist position at Deloitte, Hyderabad. Salary: 10 LPA to 18 LPA. Must have Python, SQL, Pandas, NumPy and Statistics experience. Remote work is not available."
+    },
+    {
+        "id": 8,
+        "job_text": "Tesla is recruiting an Embedded Software Engineer in Pune. Compensation ranges between 12 LPA and 22 LPA. Skills required include C++, Embedded C and RTOS. Work location is office-based."
+    },
+    {
+        "id": 9,
+        "job_text": "Hiring Cloud Engineer at Accenture in Chennai. Required skills include AWS, Docker, Kubernetes and Terraform. Flexible work arrangements are available."
+    },
+    {
+        "id": 10,
+        "job_text": "Netflix is looking for a Senior Software Engineer in Mumbai. Annual salary is 30-45 LPA. Required skills: Java, Distributed Systems, Microservices and AWS. Fully remote position."
+    }
+]
