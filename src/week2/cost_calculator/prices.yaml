@@ -1,13 +1,15 @@
-
 models:
-  example-model:
-    provider: example
-    input_price_per_million: 0.50
-    output_price_per_million: 2.00
-    effective_from: "2026-01-01"
+  openai/gpt-oss-20b:
+    provider: groq
+    input_price_per_million: 5
+    output_price_per_million: 10
 
-  example-model-v2:
-    provider: example
-    input_price_per_million: 1.00
-    output_price_per_million: 4.00
-    effective_from: "2026-07-01"
+  gemini-3.5-flash-lite:
+    provider: gemini
+    input_price_per_million: 2
+    output_price_per_million: 4
+
+  llama3.2:
+    provider: ollama
+    input_price_per_million: 1
+    output_price_per_million: 2
